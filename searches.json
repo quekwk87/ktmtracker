@@ -1,13 +1,6 @@
 {
   "searches": [
     {
-      "origin": "WOODLANDS CIQ",
-      "date": "04/12/2026",
-      "pax": 5,
-      "preferred_times": [],
-      "enabled": true
-    },
-    {
       "origin": "JB SENTRAL",
       "date": "06/12/2026",
       "pax": 5,
