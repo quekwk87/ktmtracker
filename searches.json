@@ -1,3 +1,17 @@
 {
-  "searches": []
+  "searches": [
+    {
+      "origin": "JB SENTRAL",
+      "date": "22/12/2026",
+      "pax": 5,
+      "preferred_times": [
+        "17:45",
+        "19:00",
+        "20:15",
+        "21:30",
+        "22:45"
+      ],
+      "enabled": true
+    }
+  ]
 }
