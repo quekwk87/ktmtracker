@@ -23,6 +23,34 @@
         "21:30"
       ],
       "enabled": true
+    },
+    {
+      "origin": "WOODLANDS CIQ",
+      "date": "26/12/2026",
+      "pax": 2,
+      "preferred_times": [
+        "09:45",
+        "12:30",
+        "13:45",
+        "15:00",
+        "16:15",
+        "17:30",
+        "18:45"
+      ],
+      "enabled": true
+    },
+    {
+      "origin": "JB SENTRAL",
+      "date": "28/12/2026",
+      "pax": 2,
+      "preferred_times": [
+        "14:00",
+        "15:15",
+        "16:30",
+        "17:45",
+        "19:00"
+      ],
+      "enabled": true
     }
   ]
 }
