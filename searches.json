@@ -2,18 +2,6 @@
   "searches": [
     {
       "origin": "JB SENTRAL",
-      "date": "28/12/2026",
-      "pax": 2,
-      "preferred_times": [
-        "16:30",
-        "17:45",
-        "19:00",
-        "20:15"
-      ],
-      "enabled": true
-    },
-    {
-      "origin": "JB SENTRAL",
       "date": "29/12/2026",
       "pax": 2,
       "preferred_times": [
